@@ -10,11 +10,9 @@ packets. It is implemented in pure Go; the only external dependency is
 the Go Protocol Buffers module, for the IS2 protocol of the APRS-IS
 client.
 
-The original Perl module is stable and fast enough to parse the APRS-IS
-stream in real time, and is used to power the <http://aprs.fi/> web site.
-
-But nobody actually tested or used this Go port yet. I have no clue whether
-it works.
+The original Perl module used to parse the APRS-IS data stream for the
+<http://aprs.fi/> web site. It has now been replaced with this Go port,
+which seems to work equally well - just faster.
 
 ## Performance
 
